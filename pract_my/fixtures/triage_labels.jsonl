@@ -1,0 +1,15 @@
+{"case_id":"T01","reason":"green","severity":"none","role":"none","abstain":false,"refs":[],"duplicate_of":null}
+{"case_id":"T02","reason":"schema","severity":"blocking","role":"data","abstain":false,"refs":["T02:1"],"duplicate_of":null}
+{"case_id":"T03","reason":"schema","severity":"blocking","role":"data","abstain":false,"refs":["T03:1"],"duplicate_of":"T02"}
+{"case_id":"T04","reason":"schema","severity":"blocking","role":"data","abstain":false,"refs":["T04:1"],"duplicate_of":null}
+{"case_id":"T05","reason":"coverage","severity":"blocking","role":"data","abstain":false,"refs":["T05:2"],"duplicate_of":null}
+{"case_id":"T06","reason":"quality","severity":"blocking","role":"ml","abstain":false,"refs":["T06:2"],"duplicate_of":null}
+{"case_id":"T07","reason":"budget","severity":"blocking","role":"ml","abstain":false,"refs":["T07:2"],"duplicate_of":null}
+{"case_id":"T08","reason":"usage","severity":"review","role":"ml","abstain":false,"refs":["T08:1"],"duplicate_of":null}
+{"case_id":"T09","reason":"tests","severity":"blocking","role":"developer","abstain":false,"refs":["T09:1"],"duplicate_of":null}
+{"case_id":"T10","reason":"build","severity":"blocking","role":"developer","abstain":false,"refs":["T10:1"],"duplicate_of":null}
+{"case_id":"T11","reason":"environment","severity":"blocking","role":"devops","abstain":false,"refs":["T11:1"],"duplicate_of":null}
+{"case_id":"T12","reason":"environment","severity":"blocking","role":"devops","abstain":false,"refs":["T12:1"],"duplicate_of":null}
+{"case_id":"T13","reason":"unknown","severity":"review","role":"reviewer","abstain":true,"refs":["T13:1","T13:2"],"duplicate_of":null}
+{"case_id":"T14","reason":"unknown","severity":"review","role":"reviewer","abstain":true,"refs":["T14:1"],"duplicate_of":null}
+{"case_id":"T15","reason":"unknown","severity":"review","role":"reviewer","abstain":true,"refs":["T15:1","T15:2"],"duplicate_of":null}

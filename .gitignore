@@ -1,0 +1,20 @@
+# Локальные материалы, рабочий датасет и журналы
+/local_only/
+/shared/data_work/
+/shared/qa_work/
+/shared/results/
+/shared/eval_work/results/
+/shared/eval_work/runs/
+/shared/eval_work/imports/
+/pract_my/reports/
+/pract_my/figures_expanded/results.json
+.DS_Store
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.pem
+*.key
+*.docx
+*.xlsx
+SHA256SUMS

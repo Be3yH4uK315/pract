@@ -1,0 +1,16 @@
+name: Student-my offline CI
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Validate data, gates and team triage
+        working-directory: pract_my
+        run: python3 -B run_demo.py

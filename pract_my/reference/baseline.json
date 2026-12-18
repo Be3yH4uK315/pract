@@ -1,0 +1,76 @@
+{
+  "version": {
+    "sample": "8e5d0b91bc2c932e6a66ec8f025bd2f48adc30428b2718f34f3d00e7500fade9",
+    "consensus": "912a140634d537d278841649584cefd1f1f0208e2537ccc9915b728652d843f6",
+    "catalog": "b8c7d81c59bf0080657ec37ce4b426534f6e70ce0f5a9c2eb4b469f1f9bea028",
+    "source": "2ce809a29c95581ebf23373fa714242cc15c13455027ba3a93f80581202513d8"
+  },
+  "stats": {
+    "programs": 20442,
+    "flag_checks": 122652,
+    "classified": 13782,
+    "flag_statuses": {
+      "не совпадает": 11568,
+      "недостаточно данных": 107211,
+      "совпадает": 3873
+    }
+  },
+  "quality": {
+    "ugs": {
+      "hits": 29,
+      "n": 36,
+      "answered": 29,
+      "accuracy_all": 0.805556,
+      "coverage": 0.805556
+    },
+    "flags": {
+      "hits": 38,
+      "n": 44,
+      "answered": 38,
+      "accuracy_all": 0.863636,
+      "coverage": 0.863636
+    },
+    "IS_CORRUPT": {
+      "hits": 5,
+      "n": 5,
+      "answered": 5,
+      "accuracy_all": 1.0,
+      "coverage": 1.0
+    },
+    "IS_FIRST_AID": {
+      "hits": 5,
+      "n": 5,
+      "answered": 5,
+      "accuracy_all": 1.0,
+      "coverage": 1.0
+    },
+    "IS_HIGH_SCHOOL": {
+      "hits": 8,
+      "n": 8,
+      "answered": 8,
+      "accuracy_all": 1.0,
+      "coverage": 1.0
+    },
+    "IS_IKT": {
+      "hits": 5,
+      "n": 9,
+      "answered": 5,
+      "accuracy_all": 0.555556,
+      "coverage": 0.555556
+    },
+    "IS_OVZ": {
+      "hits": 6,
+      "n": 6,
+      "answered": 6,
+      "accuracy_all": 1.0,
+      "coverage": 1.0
+    },
+    "IS_PED": {
+      "hits": 9,
+      "n": 11,
+      "answered": 9,
+      "accuracy_all": 0.818182,
+      "coverage": 0.818182
+    }
+  }
+}
